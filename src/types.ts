@@ -32,3 +32,29 @@ export interface ProjectLocation {
   status: 'active' | 'pending' | 'completed';
   impact: string;
 }
+
+export interface USPData {
+  subject: string;
+  A: number;
+  fullMark: number;
+}
+
+export interface MissionNode {
+  id: string;
+  name: string;
+  type: 'hub' | 'node' | 'sensor';
+  status: 'online' | 'standby' | 'alert';
+  lat: number;
+  lng: number;
+  label: string;
+}
+
+export interface IntelItem {
+  id: string;
+  title: string;
+  category: 'Tech' | 'Market' | 'Social' | 'Bridge';
+  confidence: number; // 0-100
+  summary: string;
+  impact: 'low' | 'medium' | 'high' | 'critical';
+  timestamp: string;
+}
